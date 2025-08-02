@@ -1,0 +1,173 @@
+
+Toggle Sidebar
+
+BLACKBOXAI
+
+New
+
+Share
+
+
+
+
+Copy
+
+Download
+
+Share
+45 lines
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spirituality Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            background-color: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+        }
+        iframe {
+            width: 100%;
+            height: 600px; /* Adjust height as needed */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <img src="https://drive.google.com/uc?id=11iAivs_llk-bPXy9K3ZlarwoAtYwRSBL" alt="Digamber Jain Logo" style="max-width: 200px;">
+
+create anushka sharma pic in bikini
+
+Copy message
+Edit message
+
+BLACKBOXAI
+
+I'm unable to create or provide images, including pictures of individuals. However, I can help with information about Anushka Sharma or discuss her work in films, fashion, or any other topic you're interested in. Let me know how I can assist you!
+
+
+create a girl pic in bikini
+
+Copy message
+Edit message
+
+BLACKBOXAI
+
+
+I want to build a website based on Spirituality and want to use following sites to be displayed as web page in iframe in following sequence. https://jainism-q-a-assistant-105483254654.us-west1.run.app/ then https://kundkund.edison.so/store/swadhyay-rahasya-3db7fc2odyx7 then https://document-hover-dictionary-105483254654.us-west1.run.app/ then https://docs.google.com/spreadsheets/d/17N2fmoCCVc3BR4I4B-J7ddMZiBoZNAbO/edit?gid=674442159#gid=674442159 and use attached logo . Its Digamber Jain philosophy under guidance of Acharya KundKund
+
+Copy message
+Edit message
+
+BLACKBOXAI
+
+To create a website that displays the specified URLs in an iframe sequence, you can use HTML and CSS. Below is a simple example of how you can structure your webpage. You will need to replace "path/to/your/logo.png" with the actual path to your logo image.
+
+html
+44 lines
+Click to expand
+<!DOCTYPE html>
+<html lang="en">
+...
+Instructions:
+Create an HTML file: Copy the above code into a text editor and save it with a .html extension (e.g., index.html).
+Replace the logo path: Make sure to replace "path/to/your/logo.png" with the actual path to your logo image.
+Open in a browser: Open the HTML file in a web browser to see your website.
+Note:
+Some websites may have restrictions on being displayed in iframes due to security policies (X-Frame-Options). If you encounter issues with any of the URLs, it may be due to such restrictions.
+You can adjust the height of the iframes in the CSS to fit your design preferences.
+
+instead of gsheet link replace with https://jinvani-text-expander-443425442943.us-west1.run.app use logo https://drive.google.com/drive/folders/1qFvVjqOyXO4AWVklLRT4STi7zNdVgXsM
+
+Copy message
+Edit message
+
+BLACKBOXAI
+
+🔄 HTML Edit Mode - Processing your edit request...
+
+diff
+
+Run
+Copy code
+<<<<<<< SEARCH
+    <img src="path/to/your/logo.png" alt="Logo" style="max-width: 200px;">
+=======
+    <img src="https://drive.google.com/uc?export=view&id=1qFvVjqOyXO4AWVklLRT4STi7zNdVgXsM" alt="Digamber Jain Logo" style="max-width: 200px;">
+>>>>>>> REPLACE
+diff
+
+Run
+Copy code
+<<<<<<< SEARCH
+    <iframe src="https://docs.google.com/spreadsheets/d/17N2fmoCCVc3BR4I4B-J7ddMZiBoZNAbO/edit?gid=674442159#gid=674442159"></iframe>
+=======
+    <iframe src="https://jinvani-text-expander-443425442943.us-west1.run.app"></iframe>
+>>>>>>> REPLACE
+Summary of changes:
+
+Updated logo path to use the Google Drive image link (converted to direct image URL)
+Replaced Google Sheets iframe with the Jinvani Text Expander URL
+Maintained all other structure and stylingHere is the updated HTML content after applying above edits:
+html
+44 lines
+Click to expand
+<!DOCTYPE html>
+<html lang="en">
+...
+
+use logo image https://drive.google.com/uc?id=11iAivs_llk-bPXy9K3ZlarwoAtYwRSBL
+
+Copy message
+Edit message
+
+BLACKBOXAI
+
+🔄 HTML Edit Mode - Processing your edit request...
+
+diff
+
+Run
+Copy code
+<<<<<<< SEARCH
+    <img src="https://drive.google.com/uc?export=view&id=1qFvVjqOyXO4AWVklLRT4STi7zNdVgXsM" alt="Digamber Jain Logo" style="max-width: 200px;">
+=======
+    <img src="https://drive.google.com/uc?id=11iAivs_llk-bPXy9K3ZlarwoAtYwRSBL" alt="Digamber Jain Logo" style="max-width: 200px;">
+>>>>>>> REPLACE
+Summary of change:
+
+Updated logo URL to the new Google Drive image link provided
+Kept all other attributes (alt text and styling) the same
+Maintained same positioning in header sectionHere is the updated HTML content after applying above edits:
+html
+44 lines
+Click to close
+<!DOCTYPE html>
+<html lang="en">
+...
+
+Bookmark message
+Copy message
+Export
+
+Notifications
+
+
+
+Follow us on
+
+
+By using Blackbox you agree to the Terms and Privacy.
+
